@@ -15,7 +15,7 @@ When the inventories are received for the progress reports, they will be made av
 1. Create a new sheet in the Excel Workbook and name it **IOOS Removals**.
    1. This is where the stations that shouldn't be considered for the CY Inventory will be moved to.
 1. If a station is indicated to not have observations for the Calendar Year of reporting, move the row to the **IOOS Removals** sheet.
-1. Move any stations with `Platform Type` of `satellite`, `glider`, `HF-radar`, or `surface_current_meter` to the **IOOS Removals** sheet.
+1. Move any stations with `Platform Type` of `satellite`, `glider`, `HF-radar`, or `surface_current_radar` to the **IOOS Removals** sheet.
 1. Check the `Latitude` and `Longitude` columns to ensure there are valid values and those coordinates are expected (decimal point in correct place, missing negative for West, etc).
    1. Any issues with coordinates should be relayed back to the RA. 
 1. Check the `Variable Names` for any out of the ordinary names. The goal is to be provided CF standard names, if possible. Otherwise, a descriptive term is sufficient. 
