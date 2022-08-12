@@ -12,13 +12,21 @@ When the inventories are received for the progress reports, they will be made av
    1. Review any comments provided in the *Additional notes* column.
    1. Review any notes, added as comments, for cells in the inventory.
    1. In some cases, changes from last year's inventory will be indicated with syntax formatting (strikethrough, bold, highlighted).  
-1. Create a new sheet in the Excel Workbook and name it **IOOS Removals**.
-   1. This is where the stations that shouldn't be considered for the CY Inventory will be moved to.
-1. If a station is indicated to not have observations for the Calendar Year of reporting, move the row to the **IOOS Removals** sheet.
-1. Move any stations with `Platform Type` of `satellite`, `glider`, `HF-radar`, or `surface_current_radar` to the **IOOS Removals** sheet.
-1. Check the `Latitude` and `Longitude` columns to ensure there are valid values and those coordinates are expected (decimal point in correct place, missing negative for West, etc).
-   1. Any issues with coordinates should be relayed back to the RA. 
-1. Check the `Variable Names` for any out of the ordinary names. The goal is to be provided CF standard names, if possible. Otherwise, a descriptive term is sufficient. 
+1. Clean up the inventory. What NOT to include:
+   > Assets that are not publicly served/disseminated by the RA (e.g. assets used only for internal purposes).
+   > 
+   > ▪ Federal stations that are solely owned, operated, maintained, and funded by the federal group (i.e. the RA has no involvement in the operations).
+   > 
+   > ▪ Servers, vehicles used to deploy/conduct maintenance, a laboratory, etc.
+   > 
+   > ▪ HF Radar and Gliders, since these inventories are already captured separately.
+   1. Create a new sheet in the Excel Workbook and name it **IOOS Removals**.
+      1. This is where the stations that shouldn't be considered for the CY Inventory will be moved to.
+   1. If a station is indicated to not have observations for the Calendar Year of reporting, move the row to the **IOOS Removals** sheet.
+   1. Move any stations with `Platform Type` of `satellite`, `glider`, `HF-radar`, or `surface_current_radar` to the **IOOS Removals** sheet.
+   1. Check the `Latitude` and `Longitude` columns to ensure there are valid values and those coordinates are expected (decimal point in correct place, missing negative for West, etc).
+      1. Any issues with coordinates should be relayed back to the RA. 
+   1. Check the `Variable Names` for any out of the ordinary names. The goal is to be provided CF standard names, if possible. Otherwise, a descriptive term is sufficient. 
 1. Spot check a couple of the stations to ensure data are available.
    1. Using the `RA`, `Station ID`, `WMO ID`, `Station Long Name`, or `Station Description` the station and associated data should be discoverable from the RA website and the [IOOS Catalog](https://data.ioos.us/). 
 1. If no issues are found, update the Trello card with the text `RA: Asset Inventory meets the requirements.` (replacing RA with the RA name)
